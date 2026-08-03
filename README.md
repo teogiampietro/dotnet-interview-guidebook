@@ -35,17 +35,18 @@ Each file covers one topic and follows the same structure:
 
 | File | Topic |
 |------|-------|
-| [dotnet-csharp.md](./dotnet-csharp.md) | .NET & C# |
-| [api.md](./api.md) | API (REST, Security, gRPC, GraphQL, SignalR) |
-| [entity-framework.md](./entity-framework.md) | Entity Framework |
-| [databases.md](./databases.md) | Databases |
-| [queues.md](./queues.md) | Queues |
-| [docker.md](./docker.md) | Docker |
-| [cloud-observability.md](./cloud-observability.md) | Cloud & Observability (Azure) |
-| [architecture.md](./architecture.md) | Architecture |
-| [good-practices.md](./good-practices.md) | Good Practices (Clean Code & SOLID) |
-| [testing.md](./testing.md) | Testing (Unit, Integration, Mocking) |
-| [git-cicd.md](./git-cicd.md) | Git & CI/CD |
+| [dotnet-csharp.md](./01-%20dotnet-csharp.md) | .NET & C# |
+| [api.md](./05-%20api.md) | API (REST, Security, gRPC, GraphQL, SignalR) |
+| [entity-framework.md](./02-%20entity-framework.md) | Entity Framework |
+| [databases.md](./03-%20databases.md) | Databases |
+| [queues.md](./04-%20queues.md) | Queues |
+| [docker.md](./08-%20docker.md) | Docker |
+| [cloud-observability.md](./06%20-cloud-observability.md) | Cloud & Observability (Azure) |
+| [architecture.md](./07-%20architecture.md) | Architecture |
+| [good-practices.md](./11-%20good-practices.md) | Good Practices (Clean Code & SOLID) |
+| [testing.md](./10-%20testing.md) | Testing (Unit, Integration, Mocking) |
+| [git-cicd.md](./09-%20git-cicd.md) | Git & CI/CD |
+| [ai.md](./12-%20ai.md) | AI & LLM Integration |
 
 ---
 
